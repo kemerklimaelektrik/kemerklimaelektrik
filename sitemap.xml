@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kemerendustriyel.com/</loc><lastmod>2026-12-10</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>https://kemerendustriyel.com/sitemap-tr.xml</loc><lastmod>2026-12-13</lastmod></sitemap>
+<sitemap><loc>https://kemerendustriyel.com/sitemap-en.xml</loc><lastmod>2026-12-13</lastmod></sitemap>
+<sitemap><loc>https://kemerendustriyel.com/sitemap-ru.xml</loc><lastmod>2026-12-13</lastmod></sitemap>
+<sitemap><loc>https://kemerendustriyel.com/sitemap-de.xml</loc><lastmod>2026-12-13</lastmod></sitemap>
+</sitemapindex>
